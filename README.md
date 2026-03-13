@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **far-engineering/far-engineering** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,15 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Francisco Acevedo
+### Software Architect | Java Specialist
+
+Hi there! 👋 Welcome to my engineering space. I specialize in building robust, scalable solutions with a focus on modern Java ecosystems (21+) and clean architecture.
+
+- 🏗️ **Focus:** System Architecture, Backend Development, and Scalability.
+- 🚀 **Tech Stack:** Java 21+, Spring Boot, Microservices.
+- 🌐 **Identity Portal:** [far.engineer](https://far.engineer)
+
+---
+*"Architecture is about the important stuff. Whatever that is."*
